@@ -122,6 +122,7 @@ my-next-app/
 
 
 ## 🛠️ Installation
+```
 npx create-next-app@latest
 Eslint- yes
 src/directory - yes
@@ -131,3 +132,4 @@ import alias - no
 
 npm run dev - development mode
 npm run start - production mode
+```
